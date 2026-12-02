@@ -1,5 +1,0 @@
-com\jogos\jogos_rpg\entity\Personagem.class
-com\jogos\jogos_rpg\service\PersonagemService.class
-com\jogos\jogos_rpg\JogosRpgApplication.class
-com\jogos\jogos_rpg\controller\PersonagemController.class
-com\jogos\jogos_rpg\repository\PersonagemRepository.class
